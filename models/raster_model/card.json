@@ -43,7 +43,7 @@
    57.5307
   ]
  ],
- "training_asset": "projects/gulayozov-forest-1/assets/geoservice_week3_points",
+ "training_asset": "projects/gulayozov-forest/assets/geoservice_week3_points",
  "variants": {
   "spectral": {
    "classifier": "Метод опорных векторов",
