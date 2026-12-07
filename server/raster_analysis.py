@@ -140,6 +140,10 @@ def read_card(model_dir=MODEL_DIR):
 def read_classifier(model_dir, file):
     """Классификатор Earth Engine: если файл содержит путь к Asset, загружаем его, иначе — из JSON."""
     content = open(os.path.join(model_dir, file)).read().strip()
+    # Убираем кавычки, если они есть
+    if content.startswith('"') and content.endswith('"'):
+        content = content[1:-1]
+    
     if content.startswith("projects/"):
         return ee.Classifier.load(content)
     return ee.deserializer.fromJSON(content)
