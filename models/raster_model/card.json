@@ -46,7 +46,7 @@
  "training_asset": "null",
  "variants": {
   "spectral": {
-   "classifier": "Метод опорных векторов",
+   "classifier": "Случайный лес",
    "features": [
     "B2",
     "B3",
